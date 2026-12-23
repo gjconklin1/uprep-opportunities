@@ -10,6 +10,7 @@ Drop it on any static host and it works.
 | `list-full.md` | The same 215 programs with full descriptions. What the "Download the list" button gives a human. |
 | `list.csv` | The same list for Excel or Google Sheets. |
 | `robots.txt` | Allows search engines to index the page. Delete it if you would rather the page stay unlisted. |
+| `.nojekyll` | Empty, and load-bearing on GitHub Pages. Without it Pages runs Jekyll, which converts `.md` files to HTML — which would silently break `list.md`, the file the Claude button points at. Harmless everywhere else. |
 
 ## Why this version exists
 
